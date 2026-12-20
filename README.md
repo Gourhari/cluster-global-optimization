@@ -44,7 +44,7 @@ python firefly_Al4_planar.py   # atoms confined to the xy plane
 python firefly_Al4_3D.py       # unconstrained three-dimensional search
 ```
 
-Four fireflies (trial Al4²⁻ structures) are run for up to 1000 iterations. A run stops after 100 iterations without improvement and can be restarted from `PresentValues.txt`. Results are written to `valueAl_N/`.
+Four fireflies (trial Al4²⁻ structures) are run for up to 1000 iterations. A run stops after 100 iterations without improvement and can be restarted from `PresentValues.txt`. Results are written to `valueAl_N/`. The last line of each script starts a new run of `FireflyAl.py` in the background; rename the script to `FireflyAl.py` to chain runs, or delete that line to run once.
 
 **Kick (`kick/`)**
 
